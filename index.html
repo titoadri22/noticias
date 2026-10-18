@@ -44,12 +44,72 @@
             <h1 class="text-4xl md:text-5xl font-extrabold text-slate-900 uppercase tracking-tight">NOTICIAS</h1>
         </div>
 
+        <!-- PESTAÑAS POR AÑO -->
+        <div class="flex justify-center gap-3 mb-10">
+            <button type="button" data-year-tab="2026" onclick="showYear('2026')"
+                class="year-tab px-6 py-2 rounded-full font-bold text-sm uppercase tracking-wider border-2 border-orange-600 transition-colors">2026</button>
+            <button type="button" data-year-tab="2025" onclick="showYear('2025')"
+                class="year-tab px-6 py-2 rounded-full font-bold text-sm uppercase tracking-wider border-2 border-orange-600 transition-colors">2025</button>
+        </div>
+
         <!-- CARRUSEL -->
         <div
             class="relative w-full max-w-6xl mx-auto h-auto md:h-[500px] mb-16 rounded-2xl overflow-hidden shadow-xl border border-gray-200 bg-white">
 
+            <!-- SLIDES 2026 -->
+            <div class="mySlides fade w-full h-full" data-year="2026" style="display: none;">
+                <a href="https://www.fsquashcv.com/noticias" data-news="n2026-copa-rey" class="flex flex-col md:flex-row h-full w-full group">
+                    <div
+                        class="w-full md:w-3/5 h-[300px] md:h-full relative bg-gray-100 overflow-hidden flex items-center justify-center">
+                        <img decoding="async" src="img/2026/DebxaUsCkFv_1.jpg"
+                            class="h-full w-full object-contain transition-transform duration-1000 group-hover:scale-105"
+                            alt="Álex Boni, semifinalista en la Copa del Rey">
+                    </div>
+                    <div class="w-full md:w-2/5 h-auto md:h-full p-8 md:p-12 flex flex-col justify-center bg-white">
+                        <span class="text-orange-600 font-bold text-xs uppercase tracking-wider mb-2">Nacional</span>
+                        <h2 class="text-2xl md:text-3xl font-black text-slate-900 leading-tight mb-4">Álex Boni, semifinalista en la Copa del Rey</h2>
+                        <p class="text-slate-600 mb-6">Álex Boni se cuela entre los cuatro mejores de la Copa de S.M. el Rey en Palencia, tras ganar a Adrián Revert en cuartos.</p>
+                        <span class="text-orange-600 font-bold text-sm uppercase hover:underline">Leer más →</span>
+                    </div>
+                </a>
+            </div>
+
+            <div class="mySlides fade w-full h-full" data-year="2026" style="display: none;">
+                <a href="https://www.fsquashcv.com/noticias" data-news="n2026-selecciones" class="flex flex-col md:flex-row h-full w-full group">
+                    <div
+                        class="w-full md:w-3/5 h-[300px] md:h-full relative bg-gray-100 overflow-hidden flex items-center justify-center">
+                        <img decoding="async" src="img/2026/DeXHvxJlsrS_1.jpg"
+                            class="h-full w-full object-contain transition-transform duration-1000 group-hover:scale-105"
+                            alt="Bronce para la selección masculina en el Campeonato de España de Selecciones">
+                    </div>
+                    <div class="w-full md:w-2/5 h-auto md:h-full p-8 md:p-12 flex flex-col justify-center bg-white">
+                        <span class="text-orange-600 font-bold text-xs uppercase tracking-wider mb-2">Selecciones</span>
+                        <h2 class="text-2xl md:text-3xl font-black text-slate-900 leading-tight mb-4">Bronce para la selección masculina en el Campeonato de España de Selecciones</h2>
+                        <p class="text-slate-600 mb-6">La selección masculina sube al podio en Sestao y mejora el cuarto puesto de 2025. El equipo femenino termina cuarto.</p>
+                        <span class="text-orange-600 font-bold text-sm uppercase hover:underline">Leer más →</span>
+                    </div>
+                </a>
+            </div>
+
+            <div class="mySlides fade w-full h-full" data-year="2026" style="display: none;">
+                <a href="https://www.fsquashcv.com/noticias" data-news="n2026-algemesi-europa" class="flex flex-col md:flex-row h-full w-full group">
+                    <div
+                        class="w-full md:w-3/5 h-[300px] md:h-full relative bg-gray-100 overflow-hidden flex items-center justify-center">
+                        <img decoding="async" src="img/2026/Dd841FMDIy1_1.jpg"
+                            class="h-full w-full object-contain transition-transform duration-1000 group-hover:scale-105"
+                            alt="Club Squash Algemesí, bronce en el Europeo de Clubes">
+                    </div>
+                    <div class="w-full md:w-2/5 h-auto md:h-full p-8 md:p-12 flex flex-col justify-center bg-white">
+                        <span class="text-orange-600 font-bold text-xs uppercase tracking-wider mb-2">Clubes</span>
+                        <h2 class="text-2xl md:text-3xl font-black text-slate-900 leading-tight mb-4">Club Squash Algemesí, bronce en el Europeo de Clubes</h2>
+                        <p class="text-slate-600 mb-6">El campeón de España se cuelga el bronce en Núremberg tras ganar al Roehampton, campeón de Europa en 2024 y 2025.</p>
+                        <span class="text-orange-600 font-bold text-sm uppercase hover:underline">Leer más →</span>
+                    </div>
+                </a>
+            </div>
+
             <!-- SLIDE 1: MASTERS CV 2025 -->
-            <div class="mySlides fade w-full h-full" style="display: block;">
+            <div class="mySlides fade w-full h-full" data-year="2026" style="display: none;">
                 <a href="https://www.fsquashcv.com/masterscv2025" class="flex flex-col md:flex-row h-full w-full group">
                     <div
                         class="w-full md:w-3/5 h-[300px] md:h-full relative bg-gray-100 overflow-hidden flex items-center justify-center">
@@ -71,7 +131,7 @@
             </div>
 
             <!-- SLIDE 2 -->
-            <div class="mySlides fade w-full h-full" style="display: none;">
+            <div class="mySlides fade w-full h-full" data-year="2025" style="display: none;">
                 <a href="https://www.fsquashcv.com/algemesiseptimos-1"
                     class="flex flex-col md:flex-row h-full w-full group">
                     <div class="w-full md:w-3/5 h-[300px] md:h-full relative bg-gray-100 overflow-hidden">
@@ -92,7 +152,7 @@
             </div>
 
             <!-- SLIDE 3 -->
-            <div class="mySlides fade w-full h-full" style="display: none;">
+            <div class="mySlides fade w-full h-full" data-year="2025" style="display: none;">
                 <a href="https://www.fsquashcv.com/copaespaña111519"
                     class="flex flex-col md:flex-row h-full w-full group">
                     <div class="w-full md:w-3/5 h-[300px] md:h-full relative bg-gray-100 overflow-hidden">
@@ -113,7 +173,7 @@
             </div>
 
             <!-- SLIDE 4 -->
-            <div class="mySlides fade w-full h-full" style="display: none;">
+            <div class="mySlides fade w-full h-full" data-year="2025" style="display: none;">
                 <a href="https://www.fsquashcv.com/ikerpajarescampeonpsa"
                     class="flex flex-col md:flex-row h-full w-full group">
                     <div class="w-full md:w-3/5 h-[300px] md:h-full relative bg-gray-100 overflow-hidden">
@@ -138,14 +198,6 @@
                 onclick="plusSlides(-1)">❮</a>
             <a class="absolute top-1/2 right-4 -translate-y-1/2 bg-white/80 hover:bg-white text-slate-900 p-3 rounded-full cursor-pointer shadow-lg transition z-10"
                 onclick="plusSlides(1)">❯</a>
-        </div>
-
-        <!-- PESTAÑAS POR AÑO -->
-        <div class="flex justify-center gap-3 mb-10">
-            <button type="button" data-year-tab="2026" onclick="showYear('2026')"
-                class="year-tab px-6 py-2 rounded-full font-bold text-sm uppercase tracking-wider border-2 border-orange-600 transition-colors">2026</button>
-            <button type="button" data-year-tab="2025" onclick="showYear('2025')"
-                class="year-tab px-6 py-2 rounded-full font-bold text-sm uppercase tracking-wider border-2 border-orange-600 transition-colors">2025</button>
         </div>
 
         <!-- GRID NOTICIAS -->
@@ -2461,25 +2513,28 @@
 
     <script>
         let slideIndex = 1;
-        showSlides(slideIndex);
+        let currentYear = '2026';
 
         setInterval(function () { plusSlides(1); }, 5000);
 
         function plusSlides(n) { showSlides(slideIndex += n); }
         function currentSlide(n) { showSlides(slideIndex = n); }
 
+        // El carrusel solo rota entre los titulares del año seleccionado
         function showSlides(n) {
-            let slides = document.getElementsByClassName("mySlides");
+            const all = document.querySelectorAll(".mySlides");
+            const slides = [...all].filter(s => s.dataset.year === currentYear);
+            all.forEach(s => s.style.display = "none");
+            if (!slides.length) return;
             if (n > slides.length) { slideIndex = 1; }
             if (n < 1) { slideIndex = slides.length; }
-            for (let i = 0; i < slides.length; i++) {
-                slides[i].style.display = "none";
-            }
             slides[slideIndex - 1].style.display = "block";
         }
 
         // --- FILTRO POR AÑO ---
         function showYear(year) {
+            currentYear = year;
+            showSlides(slideIndex = 1);
             document.querySelectorAll('.news-card').forEach(card => {
                 card.style.display = card.dataset.year === year ? '' : 'none';
             });
